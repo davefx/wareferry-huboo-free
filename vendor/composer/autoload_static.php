@@ -107,6 +107,7 @@ class ComposerStaticInit18077ba343176abb519b09db19b473ce
         'Wareferry\\Huboo\\Premium\\Core\\ExpiryEmail' => __DIR__ . '/../..' . '/src/Premium/Core/ExpiryEmail.php',
         'Wareferry\\Huboo\\Premium\\Core\\MigrationPro' => __DIR__ . '/../..' . '/src/Premium/Core/MigrationPro.php',
         'Wareferry\\Huboo\\Premium\\Core\\PartialShipmentEmail' => __DIR__ . '/../..' . '/src/Premium/Core/PartialShipmentEmail.php',
+        'Wareferry\\Huboo\\Premium\\Core\\PartialShipmentNotifier' => __DIR__ . '/../..' . '/src/Premium/Core/PartialShipmentNotifier.php',
         'Wareferry\\Huboo\\Premium\\Core\\ProductRegistrar' => __DIR__ . '/../..' . '/src/Premium/Core/ProductRegistrar.php',
         'Wareferry\\Huboo\\Premium\\Core\\Router' => __DIR__ . '/../..' . '/src/Premium/Core/Router.php',
         'Wareferry\\Huboo\\Premium\\Core\\RoutingSettings' => __DIR__ . '/../..' . '/src/Premium/Core/RoutingSettings.php',

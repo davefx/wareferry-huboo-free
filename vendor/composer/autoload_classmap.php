@@ -92,6 +92,7 @@ return array(
     'Wareferry\\Huboo\\Premium\\Core\\ExpiryEmail' => $baseDir . '/src/Premium/Core/ExpiryEmail.php',
     'Wareferry\\Huboo\\Premium\\Core\\MigrationPro' => $baseDir . '/src/Premium/Core/MigrationPro.php',
     'Wareferry\\Huboo\\Premium\\Core\\PartialShipmentEmail' => $baseDir . '/src/Premium/Core/PartialShipmentEmail.php',
+    'Wareferry\\Huboo\\Premium\\Core\\PartialShipmentNotifier' => $baseDir . '/src/Premium/Core/PartialShipmentNotifier.php',
     'Wareferry\\Huboo\\Premium\\Core\\ProductRegistrar' => $baseDir . '/src/Premium/Core/ProductRegistrar.php',
     'Wareferry\\Huboo\\Premium\\Core\\Router' => $baseDir . '/src/Premium/Core/Router.php',
     'Wareferry\\Huboo\\Premium\\Core\\RoutingSettings' => $baseDir . '/src/Premium/Core/RoutingSettings.php',

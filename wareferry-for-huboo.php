@@ -4,7 +4,7 @@
  * Plugin Name:          Wareferry for Huboo
  * Plugin URI:           https://davefx.com/
  * Description:          Send WooCommerce orders to your Huboo fulfilment warehouse and track them until delivery. Not affiliated with or endorsed by Huboo.
- * Version:              0.1.2
+ * Version:              0.1.3
  * Requires at least:    7.0
  * Requires PHP:         7.4
  * Requires Plugins:     woocommerce
@@ -44,7 +44,7 @@ defined( 'ABSPATH' ) || exit;
 if ( function_exists( 'wfhuboo_fs' ) ) {
     wfhuboo_fs()->set_basename( false, __FILE__ );
 } else {
-    define( 'WFHUBOO_VERSION', '0.1.2' );
+    define( 'WFHUBOO_VERSION', '0.1.3' );
     define( 'WFHUBOO_PLUGIN_FILE', __FILE__ );
     define( 'WFHUBOO_PLUGIN_DIR', plugin_dir_path( __FILE__ ) );
     define( 'WFHUBOO_PLUGIN_URL', plugin_dir_url( __FILE__ ) );
